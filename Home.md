@@ -137,19 +137,3 @@ systemctl restart trojan
 
 转载自：atrandys.com，感谢大佬的一键脚本！
 
-Pages 4
-Find a page…
-[Home](https://github.com/pitech007/v2ray/wiki)
-[Trojan一键安装脚本及各平台客户端使用](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8)
-[Trojan简介：](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#trojan%E7%AE%80%E4%BB%8B)
-[一、系统要求及脚本介绍](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E4%B8%80%E7%B3%BB%E7%BB%9F%E8%A6%81%E6%B1%82%E5%8F%8A%E8%84%9A%E6%9C%AC%E4%BB%8B%E7%BB%8D)
-[二、安装Trojan前需要用到的东西：](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E4%BA%8C%E5%AE%89%E8%A3%85trojan%E5%89%8D%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E4%B8%9C%E8%A5%BF)
-[一台国外的VPS服务器，这里推荐两个商家的VPS，两家口碑及速度都不错。](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E4%B8%80%E5%8F%B0%E5%9B%BD%E5%A4%96%E7%9A%84vps%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%99%E9%87%8C%E6%8E%A8%E8%8D%90%E4%B8%A4%E4%B8%AA%E5%95%86%E5%AE%B6%E7%9A%84vps%E4%B8%A4%E5%AE%B6%E5%8F%A3%E7%A2%91%E5%8F%8A%E9%80%9F%E5%BA%A6%E9%83%BD%E4%B8%8D%E9%94%99)
-[一个域名，用来解析到VPS对应的IP中，像狗爹，namesilo都可以，这里推荐namesilo:](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E4%B8%80%E4%B8%AA%E5%9F%9F%E5%90%8D%E7%94%A8%E6%9D%A5%E8%A7%A3%E6%9E%90%E5%88%B0vps%E5%AF%B9%E5%BA%94%E7%9A%84ip%E4%B8%AD%E5%83%8F%E7%8B%97%E7%88%B9namesilo%E9%83%BD%E5%8F%AF%E4%BB%A5%E8%BF%99%E9%87%8C%E6%8E%A8%E8%8D%90namesilo)
-[相关连接工具：](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E7%9B%B8%E5%85%B3%E8%BF%9E%E6%8E%A5%E5%B7%A5%E5%85%B7)
-[注意，注意，注意：](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E6%B3%A8%E6%84%8F%E6%B3%A8%E6%84%8F%E6%B3%A8%E6%84%8F)
-[三、使用一键脚本安装](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E4%B8%89%E4%BD%BF%E7%94%A8%E4%B8%80%E9%94%AE%E8%84%9A%E6%9C%AC%E5%AE%89%E8%A3%85)
-[四、Trojan各平台客户端下载地址：](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E5%9B%9Btrojan%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80)
-[常见问题总结](https://github.com/pitech007/v2ray/wiki/Trojan%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC%E5%8F%8A%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%80%BB%E7%BB%93)
-[V2Ray一键安装脚本](https://github.com/pitech007/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
-[搬瓦工Just My Socks 图文购买教程](https://github.com/pitech007/v2ray/wiki/%E6%90%AC%E7%93%A6%E5%B7%A5Just-My-Socks-%E5%9B%BE%E6%96%87%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B)
